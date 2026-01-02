@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        // let obj = {
+        //     a:"ahrry",
+        //     b:"sigdel"
+
+        // }
+
+        // console.log(obj)
+
+
+        // let animal={
+        //     eats:"food"
+        // }
+
+        // let rabbbit={
+        //     jumps:true
+        // }
+
+        // rabbbit.__proto__ = animal
+
+
+        //Classes
+
+        class Animal{
+            constructor(){
+                console.log("Obj is created (animal wala)")
+            }
+
+            eats(){
+                console.log("Yes I eat")
+            }
+
+            jumps(){
+                console.log("Yes I jump")
+            }
+        }
+
+        let rabbit = new Animal()
+        console.log(rabbit)
+
+        rabbit.eats()
+
+        class Horse extends Animal{
+            constructor(name){
+                super()
+                this.name = name
+                console.log("Obj is created (horse wala)")
+            }
+
+            eats(){
+                super.eats()
+                console.log("I am horse and I eat")
+            }
+            
+
+        }
+
+        let horse1 = new Horse("Kage")
+        console.log(horse1)
+
+        horse1.eats()
+        // horse1.super.eats()
+
+        console.log(rabbit instanceof Horse)
+
+    </script>
+</body>
+</html>

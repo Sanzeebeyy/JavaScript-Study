@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+        Hey I am a box
+        </div>
+    </div>
+    
+
+    <script>
+
+        let div = document.createElement("div")
+        div.setAttribute("class","created_by_js")
+        document.querySelector(".container").append(div)
+
+        let values=["width: 50px","height: 50px"," border: 2px solid black"]
+        // div.setAttribute("style",values)
+        
+
+        values.forEach(element => {
+            div.setAttribute("style",element)
+        });
+
+        div.innerHTML = "I am gay"
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button>Add Note</button>
+    <script>
+
+        // if(localStorage.getItem("name")){
+        //     a = localStorage.getItem("name")
+        //     document.write("Welcome "+a)
+            
+        // }
+        // else{
+        // let a = prompt("Enter your name")
+        // document.write("Welcome " + a)
+
+        // localStorage.setItem("name",a)
+        // }
+
+        function saveNote(){
+            note = prompt("Enter your note")
+            document.write(note)
+            localStorage.setItem("note",note)
+            savedNote = localStorage.getItem("note")
+            console.log("The note you saved is ",savedNote)
+        }
+
+        document.querySelector("button").addEventListener("click",saveNote)
+    </script>
+</body>
+</html>

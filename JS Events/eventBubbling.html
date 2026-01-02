@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+ .child{
+        background-color: antiquewhite;
+        border: 2px solid black;
+        padding: 40px;
+        cursor: pointer;
+    }
+
+    .childcontainer{
+        background-color: aqua;
+        padding: 30px;
+    }
+    .container{
+        background-color: red;
+        padding: 30px;
+    }
+</style>
+   
+</head>
+<body>
+    <div class="container">
+        <section class="childcontainer">
+            <div class="child">
+                I am a child
+            </div>
+        </section>
+    </div>
+
+
+    <script>
+        document.querySelector(".child").addEventListener("click",(e)=>{
+            alert("Child was clicked")
+            e.stopPropagation()
+        })
+        document.querySelector(".childcontainer").addEventListener("click",()=>{
+            alert("ChildContainer was clicked")
+        })
+        document.querySelector(".container").addEventListener("click",()=>{
+            alert("Container was clicked")
+        })
+
+
+        setInterval(() => {
+            let r = Math.random()*255
+            let g = Math.random()*255
+            let b = Math.random()*255
+            document.querySelector(".childcontainer").style.backgroundColor = `rgb(${r},${g},${b})`
+        }, 0);
+
+    </script>
+</body>
+</html>
